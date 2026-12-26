@@ -1,7 +1,7 @@
 <div align="center">
 
-<img src="mission.gif" width="100%" alt="Nisrine Benaissa, Digital Infrastructure Student, space mission animation" />
-
+<div align="center">
+  <img src="mission(3).gif" width="100%" alt="Nisrine Benaissa">
 </div>
 
 ### 🛰️ Incoming transmission
