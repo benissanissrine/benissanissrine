@@ -1,16 +1,42 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**benissanissrine/benissanissrine** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<img src="mission.gif" width="100%" alt="Nisrine Benaissa, Digital Infrastructure Student, space mission animation" />
 
-Here are some ideas to get you started:
+</div>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛰️ Incoming transmission
+
+> *Stardate 2026. Somewhere between a router and a firewall,*
+> *a cadet is learning how the galaxy stays connected.*
+> *If you are reading this, your packet arrived safely.*
+
+### 🗂️ Classified crew file
+
+```yaml
+crew_member : Nisrine Benaissa
+rank        : Digital Infrastructure Student
+specialty   : [Networking, Cybersecurity]
+equipment   : [Linux, Cisco]
+directive   : Always learning
+```
+
+<details>
+<summary><b>🔐 Restricted area: click to decrypt</b></summary>
+<br>
+
+```text
+ACCESS GRANTED
+
+$ ping future
+64 bytes from future: icmp_seq=1 status=loading
+64 bytes from future: icmp_seq=2 status=still_learning
+64 bytes from future: icmp_seq=3 status=ready_for_launch 🚀
+```
+
+</details>
+
+<div align="center">
+
+`END OF TRANSMISSION` 📡
+
+</div>
